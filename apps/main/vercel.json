@@ -1,0 +1,18 @@
+{
+  "installCommand": "cd ../.. && bun install",
+  "buildCommand": "cd ../.. && bun run --cwd apps/main build",
+  "rewrites": [
+    {
+      "source": "/profile",
+      "destination": "https://defacto-case-profile.vercel.app/profile"
+    },
+    {
+      "source": "/profile/:match*",
+      "destination": "https://defacto-case-profile.vercel.app/profile/:match*"
+    },
+    {
+      "source": "/profile-static/_next/:match*",
+      "destination": "https://defacto-case-profile.vercel.app/profile-static/_next/:match*"
+    }
+  ]
+}

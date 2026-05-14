@@ -1,0 +1,25 @@
+{
+  "name": "@repo/next",
+  "version": "0.0.0",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./fonts": "./src/fonts/index.ts",
+    "./utils": "./src/utils/index.ts"
+  },
+  "license": "MIT",
+  "scripts": {},
+  "peerDependencies": {
+    "next": "catalog:",
+    "react": "catalog:"
+  },
+  "devDependencies": {
+    "@repo/config-typescript": "*",
+    "typescript": "catalog:"
+  }
+}
